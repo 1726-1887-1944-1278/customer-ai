@@ -1,3 +1,17 @@
+/**
+ * Home page for the CustomerAI application.
+ * 
+ * This is the main entry point and root route ("/") of the Next.js app.
+ * It renders the primary customer management interface, which allows users to:
+ * - View a list of all customers
+ * - Create new customer records
+ * - Edit existing customer information
+ * - Delete customer records
+ * 
+ * The page displays a header with the application title and description,
+ * followed by the CustomerManager component that handles all CRUD operations
+ * for customer data via the /api/customers API endpoints.
+ */
 import CustomerManager from "@/components/CustomerManager";
 
 export default function Home() {

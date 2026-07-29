@@ -1,0 +1,236 @@
+0 verbose cli /usr/local/bin/node /usr/local/lib/node_modules/npm/bin/npm-cli.js
+1 info using npm@10.9.8
+2 info using node@v22.23.1
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/workspace/.npmrc
+5 silly config load:file:/usr/local/etc/npmrc
+6 verbose title npm exec typescript --noEmit
+7 verbose argv "exec" "--" "typescript" "--noEmit"
+8 verbose logfile logs-max:10 dir:/workspace/.npm/_logs/2026-07-29T20_10_44_805Z-
+9 verbose logfile /workspace/.npm/_logs/2026-07-29T20_10_44_805Z-debug-0.log
+10 silly logfile done cleaning log files
+11 silly packumentCache heap:1098907648 maxSize:274726912 maxEntrySize:137363456
+12 http fetch GET 200 https://registry.npmjs.org/typescript 236ms (cache miss)
+13 silly packumentCache heap:1098907648 maxSize:274726912 maxEntrySize:137363456
+14 silly packumentCache heap:1098907648 maxSize:274726912 maxEntrySize:137363456
+15 warn exec The following package was not found and will be installed: typescript@7.0.2
+16 silly idealTree buildDeps
+17 silly fetch manifest typescript@7.0.2
+18 silly packumentCache full:https://registry.npmjs.org/typescript cache-miss
+19 http fetch GET 200 https://registry.npmjs.org/typescript 252ms (cache miss)
+20 silly packumentCache full:https://registry.npmjs.org/typescript set size:undefined disposed:false
+21 silly placeDep ROOT typescript@7.0.2 OK for:  want: 7.0.2
+22 silly fetch manifest @typescript/typescript-aix-ppc64@7.0.2
+23 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-aix-ppc64 cache-miss
+24 http fetch GET 200 https://registry.npmjs.org/@typescript%2ftypescript-aix-ppc64 31ms (cache miss)
+25 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-aix-ppc64 set size:undefined disposed:false
+26 silly fetch manifest @typescript/typescript-linux-arm@7.0.2
+27 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-linux-arm cache-miss
+28 http fetch GET 200 https://registry.npmjs.org/@typescript%2ftypescript-linux-arm 33ms (cache miss)
+29 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-linux-arm set size:undefined disposed:false
+30 silly fetch manifest @typescript/typescript-linux-x64@7.0.2
+31 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-linux-x64 cache-miss
+32 http fetch GET 200 https://registry.npmjs.org/@typescript%2ftypescript-linux-x64 34ms (cache miss)
+33 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-linux-x64 set size:undefined disposed:false
+34 silly fetch manifest @typescript/typescript-sunos-x64@7.0.2
+35 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-sunos-x64 cache-miss
+36 http fetch GET 200 https://registry.npmjs.org/@typescript%2ftypescript-sunos-x64 33ms (cache miss)
+37 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-sunos-x64 set size:undefined disposed:false
+38 silly fetch manifest @typescript/typescript-win32-x64@7.0.2
+39 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-win32-x64 cache-miss
+40 http fetch GET 200 https://registry.npmjs.org/@typescript%2ftypescript-win32-x64 31ms (cache miss)
+41 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-win32-x64 set size:undefined disposed:false
+42 silly fetch manifest @typescript/typescript-darwin-x64@7.0.2
+43 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-darwin-x64 cache-miss
+44 http fetch GET 200 https://registry.npmjs.org/@typescript%2ftypescript-darwin-x64 40ms (cache miss)
+45 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-darwin-x64 set size:undefined disposed:false
+46 silly fetch manifest @typescript/typescript-netbsd-x64@7.0.2
+47 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-netbsd-x64 cache-miss
+48 http fetch GET 200 https://registry.npmjs.org/@typescript%2ftypescript-netbsd-x64 49ms (cache miss)
+49 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-netbsd-x64 set size:undefined disposed:false
+50 silly fetch manifest @typescript/typescript-freebsd-x64@7.0.2
+51 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-freebsd-x64 cache-miss
+52 http fetch GET 200 https://registry.npmjs.org/@typescript%2ftypescript-freebsd-x64 29ms (cache miss)
+53 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-freebsd-x64 set size:undefined disposed:false
+54 silly fetch manifest @typescript/typescript-linux-arm64@7.0.2
+55 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-linux-arm64 cache-miss
+56 http fetch GET 200 https://registry.npmjs.org/@typescript%2ftypescript-linux-arm64 26ms (cache miss)
+57 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-linux-arm64 set size:undefined disposed:false
+58 silly fetch manifest @typescript/typescript-linux-ppc64@7.0.2
+59 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-linux-ppc64 cache-miss
+60 http fetch GET 200 https://registry.npmjs.org/@typescript%2ftypescript-linux-ppc64 30ms (cache miss)
+61 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-linux-ppc64 set size:undefined disposed:false
+62 silly fetch manifest @typescript/typescript-linux-s390x@7.0.2
+63 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-linux-s390x cache-miss
+64 http fetch GET 200 https://registry.npmjs.org/@typescript%2ftypescript-linux-s390x 26ms (cache miss)
+65 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-linux-s390x set size:undefined disposed:false
+66 silly fetch manifest @typescript/typescript-openbsd-x64@7.0.2
+67 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-openbsd-x64 cache-miss
+68 http fetch GET 200 https://registry.npmjs.org/@typescript%2ftypescript-openbsd-x64 33ms (cache miss)
+69 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-openbsd-x64 set size:undefined disposed:false
+70 silly fetch manifest @typescript/typescript-win32-arm64@7.0.2
+71 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-win32-arm64 cache-miss
+72 http fetch GET 200 https://registry.npmjs.org/@typescript%2ftypescript-win32-arm64 28ms (cache miss)
+73 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-win32-arm64 set size:undefined disposed:false
+74 silly fetch manifest @typescript/typescript-darwin-arm64@7.0.2
+75 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-darwin-arm64 cache-miss
+76 http fetch GET 200 https://registry.npmjs.org/@typescript%2ftypescript-darwin-arm64 27ms (cache miss)
+77 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-darwin-arm64 set size:undefined disposed:false
+78 silly fetch manifest @typescript/typescript-netbsd-arm64@7.0.2
+79 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-netbsd-arm64 cache-miss
+80 http fetch GET 200 https://registry.npmjs.org/@typescript%2ftypescript-netbsd-arm64 29ms (cache miss)
+81 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-netbsd-arm64 set size:undefined disposed:false
+82 silly fetch manifest @typescript/typescript-freebsd-arm64@7.0.2
+83 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-freebsd-arm64 cache-miss
+84 http fetch GET 200 https://registry.npmjs.org/@typescript%2ftypescript-freebsd-arm64 28ms (cache miss)
+85 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-freebsd-arm64 set size:undefined disposed:false
+86 silly fetch manifest @typescript/typescript-linux-loong64@7.0.2
+87 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-linux-loong64 cache-miss
+88 http fetch GET 200 https://registry.npmjs.org/@typescript%2ftypescript-linux-loong64 27ms (cache miss)
+89 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-linux-loong64 set size:undefined disposed:false
+90 silly fetch manifest @typescript/typescript-linux-riscv64@7.0.2
+91 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-linux-riscv64 cache-miss
+92 http fetch GET 200 https://registry.npmjs.org/@typescript%2ftypescript-linux-riscv64 36ms (cache miss)
+93 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-linux-riscv64 set size:undefined disposed:false
+94 silly fetch manifest @typescript/typescript-openbsd-arm64@7.0.2
+95 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-openbsd-arm64 cache-miss
+96 http fetch GET 200 https://registry.npmjs.org/@typescript%2ftypescript-openbsd-arm64 29ms (cache miss)
+97 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-openbsd-arm64 set size:undefined disposed:false
+98 silly fetch manifest @typescript/typescript-linux-mips64el@7.0.2
+99 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-linux-mips64el cache-miss
+100 http fetch GET 200 https://registry.npmjs.org/@typescript%2ftypescript-linux-mips64el 30ms (cache miss)
+101 silly packumentCache full:https://registry.npmjs.org/@typescript%2ftypescript-linux-mips64el set size:undefined disposed:false
+102 silly placeDep ROOT @typescript/typescript-aix-ppc64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+103 silly placeDep ROOT @typescript/typescript-darwin-arm64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+104 silly placeDep ROOT @typescript/typescript-darwin-x64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+105 silly placeDep ROOT @typescript/typescript-freebsd-arm64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+106 silly placeDep ROOT @typescript/typescript-freebsd-x64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+107 silly placeDep ROOT @typescript/typescript-linux-arm@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+108 silly placeDep ROOT @typescript/typescript-linux-arm64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+109 silly placeDep ROOT @typescript/typescript-linux-loong64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+110 silly placeDep ROOT @typescript/typescript-linux-mips64el@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+111 silly placeDep ROOT @typescript/typescript-linux-ppc64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+112 silly placeDep ROOT @typescript/typescript-linux-riscv64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+113 silly placeDep ROOT @typescript/typescript-linux-s390x@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+114 silly placeDep ROOT @typescript/typescript-linux-x64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+115 silly placeDep ROOT @typescript/typescript-netbsd-arm64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+116 silly placeDep ROOT @typescript/typescript-netbsd-x64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+117 silly placeDep ROOT @typescript/typescript-openbsd-arm64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+118 silly placeDep ROOT @typescript/typescript-openbsd-x64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+119 silly placeDep ROOT @typescript/typescript-sunos-x64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+120 silly placeDep ROOT @typescript/typescript-win32-arm64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+121 silly placeDep ROOT @typescript/typescript-win32-x64@7.0.2 OK for: typescript@7.0.2 want: 7.0.2
+122 silly reify moves {}
+123 silly audit bulk request {
+123 silly audit   typescript: [ '7.0.2' ],
+123 silly audit   '@typescript/typescript-aix-ppc64': [ '7.0.2' ],
+123 silly audit   '@typescript/typescript-darwin-arm64': [ '7.0.2' ],
+123 silly audit   '@typescript/typescript-darwin-x64': [ '7.0.2' ],
+123 silly audit   '@typescript/typescript-freebsd-arm64': [ '7.0.2' ],
+123 silly audit   '@typescript/typescript-freebsd-x64': [ '7.0.2' ],
+123 silly audit   '@typescript/typescript-linux-arm': [ '7.0.2' ],
+123 silly audit   '@typescript/typescript-linux-arm64': [ '7.0.2' ],
+123 silly audit   '@typescript/typescript-linux-loong64': [ '7.0.2' ],
+123 silly audit   '@typescript/typescript-linux-mips64el': [ '7.0.2' ],
+123 silly audit   '@typescript/typescript-linux-ppc64': [ '7.0.2' ],
+123 silly audit   '@typescript/typescript-linux-riscv64': [ '7.0.2' ],
+123 silly audit   '@typescript/typescript-linux-s390x': [ '7.0.2' ],
+123 silly audit   '@typescript/typescript-linux-x64': [ '7.0.2' ],
+123 silly audit   '@typescript/typescript-netbsd-arm64': [ '7.0.2' ],
+123 silly audit   '@typescript/typescript-netbsd-x64': [ '7.0.2' ],
+123 silly audit   '@typescript/typescript-openbsd-arm64': [ '7.0.2' ],
+123 silly audit   '@typescript/typescript-openbsd-x64': [ '7.0.2' ],
+123 silly audit   '@typescript/typescript-sunos-x64': [ '7.0.2' ],
+123 silly audit   '@typescript/typescript-win32-arm64': [ '7.0.2' ],
+123 silly audit   '@typescript/typescript-win32-x64': [ '7.0.2' ]
+123 silly audit }
+124 verbose reify failed optional dependency /workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-win32-x64
+125 silly reify mark deleted [
+125 silly reify   '/workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-win32-x64'
+125 silly reify ]
+126 verbose reify failed optional dependency /workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-win32-arm64
+127 silly reify mark deleted [
+127 silly reify   '/workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-win32-arm64'
+127 silly reify ]
+128 verbose reify failed optional dependency /workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-sunos-x64
+129 silly reify mark deleted [
+129 silly reify   '/workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-sunos-x64'
+129 silly reify ]
+130 verbose reify failed optional dependency /workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-openbsd-x64
+131 silly reify mark deleted [
+131 silly reify   '/workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-openbsd-x64'
+131 silly reify ]
+132 verbose reify failed optional dependency /workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-openbsd-arm64
+133 silly reify mark deleted [
+133 silly reify   '/workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-openbsd-arm64'
+133 silly reify ]
+134 verbose reify failed optional dependency /workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-netbsd-x64
+135 silly reify mark deleted [
+135 silly reify   '/workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-netbsd-x64'
+135 silly reify ]
+136 verbose reify failed optional dependency /workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-netbsd-arm64
+137 silly reify mark deleted [
+137 silly reify   '/workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-netbsd-arm64'
+137 silly reify ]
+138 verbose reify failed optional dependency /workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-linux-s390x
+139 silly reify mark deleted [
+139 silly reify   '/workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-linux-s390x'
+139 silly reify ]
+140 verbose reify failed optional dependency /workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-linux-riscv64
+141 silly reify mark deleted [
+141 silly reify   '/workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-linux-riscv64'
+141 silly reify ]
+142 verbose reify failed optional dependency /workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-linux-ppc64
+143 silly reify mark deleted [
+143 silly reify   '/workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-linux-ppc64'
+143 silly reify ]
+144 verbose reify failed optional dependency /workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-linux-mips64el
+145 silly reify mark deleted [
+145 silly reify   '/workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-linux-mips64el'
+145 silly reify ]
+146 verbose reify failed optional dependency /workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-linux-loong64
+147 silly reify mark deleted [
+147 silly reify   '/workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-linux-loong64'
+147 silly reify ]
+148 verbose reify failed optional dependency /workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-linux-arm64
+149 silly reify mark deleted [
+149 silly reify   '/workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-linux-arm64'
+149 silly reify ]
+150 verbose reify failed optional dependency /workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-linux-arm
+151 silly reify mark deleted [
+151 silly reify   '/workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-linux-arm'
+151 silly reify ]
+152 verbose reify failed optional dependency /workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-freebsd-x64
+153 silly reify mark deleted [
+153 silly reify   '/workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-freebsd-x64'
+153 silly reify ]
+154 verbose reify failed optional dependency /workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-freebsd-arm64
+155 silly reify mark deleted [
+155 silly reify   '/workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-freebsd-arm64'
+155 silly reify ]
+156 verbose reify failed optional dependency /workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-darwin-x64
+157 silly reify mark deleted [
+157 silly reify   '/workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-darwin-x64'
+157 silly reify ]
+158 verbose reify failed optional dependency /workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-darwin-arm64
+159 silly reify mark deleted [
+159 silly reify   '/workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-darwin-arm64'
+159 silly reify ]
+160 verbose reify failed optional dependency /workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-aix-ppc64
+161 silly reify mark deleted [
+161 silly reify   '/workspace/.npm/_npx/9ca470fa61f45e06/node_modules/@typescript/typescript-aix-ppc64'
+161 silly reify ]
+162 http cache @typescript/typescript-linux-x64@https://registry.npmjs.org/@typescript/typescript-linux-x64/-/typescript-linux-x64-7.0.2.tgz 1ms (cache hit)
+163 http cache typescript@https://registry.npmjs.org/typescript/-/typescript-7.0.2.tgz 0ms (cache hit)
+164 silly tarball no local data for @typescript/typescript-linux-x64@https://registry.npmjs.org/@typescript/typescript-linux-x64/-/typescript-linux-x64-7.0.2.tgz. Extracting by manifest.
+165 silly tarball no local data for typescript@https://registry.npmjs.org/typescript/-/typescript-7.0.2.tgz. Extracting by manifest.
+166 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 140ms
+167 silly audit report {}
+168 http fetch GET 200 https://registry.npmjs.org/@typescript/typescript-linux-x64/-/typescript-linux-x64-7.0.2.tgz 832ms (cache miss)
+169 http fetch GET 200 https://registry.npmjs.org/typescript/-/typescript-7.0.2.tgz 852ms (cache miss)
+170 verbose cwd /workspace
+171 verbose os Linux 6.18.38-73.137.amzn2023.x86_64
+172 verbose node v22.23.1
+173 verbose npm  v10.9.8
+174 verbose exit 1
+175 verbose code 1
