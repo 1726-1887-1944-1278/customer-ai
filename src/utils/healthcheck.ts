@@ -1,14 +1,15 @@
+import { prisma } from '@/lib/prisma';
+
 /**
  * Health status interface for the application
  */
 export interface HealthStatus {
   status: 'healthy' | 'degraded' | 'unhealthy';
   timestamp: string; // ISO 8601 format
-  uptime: number; // milliseconds since page load
+  uptime: number; // milliseconds since process start
   version: string; // application version
   checks: {
-    dom: boolean; // DOM availability
-    memory: boolean; // memory usage < 90%
+    database: boolean; // database connectivity
   };
 }
 
@@ -26,35 +27,14 @@ function getVersion(): string {
 }
 
 /**
- * Check if DOM is available
+ * Check database connectivity
  */
-function checkDom(): boolean {
+async function checkDatabase(): Promise<boolean> {
   try {
-    // In a server environment, document won't exist
-    // In a browser environment, we check if document.documentElement exists
-    if (typeof document === 'undefined') {
-      return false;
-    }
-    return document.documentElement !== null;
+    await prisma.$queryRaw`SELECT 1`;
+    return true;
   } catch {
     return false;
-  }
-}
-
-/**
- * Check memory usage
- * Returns true if memory usage is below 90%
- */
-function checkMemory(): boolean {
-  try {
-    // In a browser environment, performance.memory might not be available
-    if (typeof performance === 'undefined' || !performance.memory) {
-      return true; // Assume healthy if we can't check
-    }
-    const usagePercent = (performance.memory.usedJSHeapSize / performance.memory.jsHeapSizeLimit) * 100;
-    return usagePercent < 90;
-  } catch {
-    return true; // Assume healthy if we can't check
   }
 }
 
@@ -63,10 +43,10 @@ function checkMemory(): boolean {
  */
 function getUptime(): number {
   try {
-    if (typeof performance === 'undefined' || !performance.now) {
+    if (typeof process === 'undefined' || !process.uptime) {
       return 0;
     }
-    return performance.now();
+    return process.uptime() * 1000; // Convert seconds to milliseconds
   } catch {
     return 0;
   }
@@ -76,18 +56,12 @@ function getUptime(): number {
  * Perform a health check on the application
  * Returns a HealthStatus object with the current health state
  */
-export function healthcheck(): HealthStatus {
-  const domCheck = checkDom();
-  const memoryCheck = checkMemory();
+export async function healthcheck(): Promise<HealthStatus> {
+  const databaseCheck = await checkDatabase();
 
-  let status: 'healthy' | 'degraded' | 'unhealthy';
-  if (!domCheck) {
-    status = 'unhealthy';
-  } else if (!memoryCheck) {
-    status = 'degraded';
-  } else {
-    status = 'healthy';
-  }
+  const status: 'healthy' | 'degraded' | 'unhealthy' = databaseCheck
+    ? 'healthy'
+    : 'unhealthy';
 
   return {
     status,
@@ -95,8 +69,7 @@ export function healthcheck(): HealthStatus {
     uptime: getUptime(),
     version: getVersion(),
     checks: {
-      dom: domCheck,
-      memory: memoryCheck,
+      database: databaseCheck,
     },
   };
 }
