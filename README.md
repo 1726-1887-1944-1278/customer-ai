@@ -58,7 +58,6 @@ CustomerAI provides a simple interface to manage customer records. Each customer
 ## Project structure
 
 - `prisma/` — Prisma schema and migrations
-  - `schema.prisma` — Customer model definition
 - `src/app/` — Next.js App Router pages and API routes
   - `page.tsx` — Home page rendering CustomerManager
   - `api/customers/route.ts` — GET (list), POST (create)
