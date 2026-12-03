@@ -1,3 +1,11 @@
+/**
+ * Home page for CustomerAI application.
+ * 
+ * This is the main entry point that renders the customer management interface.
+ * It displays the application header with title and description, and includes
+ * the CustomerManager component which provides full CRUD functionality for
+ * managing customer records (create, read, update, delete).
+ */
 import CustomerManager from "@/components/CustomerManager";
 
 export default function Home() {
