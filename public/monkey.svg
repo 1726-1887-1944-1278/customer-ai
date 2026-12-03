@@ -1,0 +1,41 @@
+<svg width="400" height="400" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="400" height="400" fill="white"/>
+  
+  <!-- Monkey face (brown circle) -->
+  <ellipse cx="200" cy="200" rx="100" ry="100" fill="#8B5A2B" stroke="black" stroke-width="2"/>
+  
+  <!-- Ears -->
+  <ellipse cx="95" cy="145" rx="25" ry="25" fill="#8B5A2B" stroke="black" stroke-width="2"/>
+  <ellipse cx="305" cy="145" rx="25" ry="25" fill="#8B5A2B" stroke="black" stroke-width="2"/>
+  
+  <!-- Inner ears (lighter) -->
+  <ellipse cx="95" cy="145" rx="15" ry="15" fill="#D2B48C"/>
+  <ellipse cx="305" cy="145" rx="15" ry="15" fill="#D2B48C"/>
+  
+  <!-- Face area (lighter brown oval) -->
+  <ellipse cx="200" cy="230" rx="70" ry="50" fill="#D2B48C"/>
+  
+  <!-- Eyes -->
+  <!-- Left eye -->
+  <ellipse cx="165" cy="185" rx="15" ry="15" fill="white" stroke="black" stroke-width="2"/>
+  <ellipse cx="165" cy="185" rx="5" ry="5" fill="black"/>
+  
+  <!-- Right eye -->
+  <ellipse cx="235" cy="185" rx="15" ry="15" fill="white" stroke="black" stroke-width="2"/>
+  <ellipse cx="235" cy="185" rx="5" ry="5" fill="black"/>
+  
+  <!-- Nose -->
+  <ellipse cx="200" cy="222" rx="15" ry="12" fill="#654321" stroke="black" stroke-width="2"/>
+  
+  <!-- Nostrils -->
+  <ellipse cx="193" cy="222" rx="3" ry="4" fill="black"/>
+  <ellipse cx="207" cy="222" rx="3" ry="4" fill="black"/>
+  
+  <!-- Mouth (smile) -->
+  <path d="M 170 240 Q 200 260 230 240" stroke="black" stroke-width="3" fill="none"/>
+  
+  <!-- Eyebrows -->
+  <path d="M 150 170 Q 165 165 180 170" stroke="black" stroke-width="2" fill="none"/>
+  <path d="M 220 170 Q 235 165 250 170" stroke="black" stroke-width="2" fill="none"/>
+</svg>
